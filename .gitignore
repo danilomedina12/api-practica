@@ -1,0 +1,14 @@
+# Ignorar ?
+# Dependencias de Node (son miles de archivos, nunca se suben)
+node_modules/
+
+# Variables de entorno
+.env
+
+# Logs de errores
+npm-debug.log
+*.log
+
+# Archivos de sistema operativo (basura)
+.DS_Store
+Thumbs.db
